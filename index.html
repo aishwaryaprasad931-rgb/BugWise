@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BugWise | Code Error Explainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🐞 BugWise</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Debug Smarter.<br><span>Code Better.</span></h1>
+    <p>
+        Find coding mistakes, understand errors and learn
+        how to fix them with BugWise.
+    </p>
+    <a href="#analyzer" class="start-btn">Start Debugging →</a>
+</section>
+
+<section class="analyzer" id="analyzer">
+    <h2>Code Error Analyzer</h2>
+    <p>Paste your code below to identify common errors.</p>
+
+    <div class="editor">
+        <div class="editor-header">
+            <label for="language">Select Language</label>
+            <select id="language">
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+        </div>
+
+        <textarea id="code" placeholder="Paste your code here..."></textarea>
+
+        <div class="actions">
+            <button onclick="analyzeCode()">Analyze Code</button>
+            <button class="clear-btn" onclick="clearCode()">Clear</button>
+        </div>
+    </div>
+
+    <div class="result" id="result">
+        <h3>Analysis Results</h3>
+        <p>Your error explanations will appear here.</p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Why BugWise?</h2>
+    <div class="features">
+        <div class="feature">
+            <h3>🔍 Error Detection</h3>
+            <p>Identify common coding mistakes.</p>
+        </div>
+        <div class="feature">
+            <h3>💡 Easy Explanations</h3>
+            <p>Understand errors in simple language.</p>
+        </div>
+        <div class="feature">
+            <h3>🛠️ Suggested Fixes</h3>
+            <p>Learn how to correct your code.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BugWise | Learn. Debug. Improve.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
